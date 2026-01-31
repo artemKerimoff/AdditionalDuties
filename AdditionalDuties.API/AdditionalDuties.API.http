@@ -1,0 +1,6 @@
+@AdditionalDuties.API_HostAddress = http://localhost:5277
+
+GET {{AdditionalDuties.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
